@@ -44,9 +44,9 @@
 
 ### 7. Iniciando os serviços do Zabbix Server e Agent
 
-`systemctl restart zabbix-server zabbix-agent apache2`
+* `systemctl restart zabbix-server zabbix-agent apache2`
 
-`systemctl enable zabbix-server zabbix-agent apache2`
+* `systemctl enable zabbix-server zabbix-agent apache2`
 
 ### 8. Abrindo o Zabbix na página web
 
