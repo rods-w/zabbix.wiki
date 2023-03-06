@@ -51,3 +51,5 @@
 ### 8. Abrindo o Zabbix na página web
 
 `http://ENDEREÇOIP/zabbix`
+
+> Por padrão o usuário é "Admin" e senha "zabbix"
